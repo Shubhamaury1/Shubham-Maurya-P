@@ -20,7 +20,7 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 left-0 w-full bg-[#edf9fe]/95 backdrop-blur-sm z-50 transition-all">
+    <header className="sticky top-0 left-0 w-full bg-[#edf9fe]/95 backdrop-blur-sm z-[100] transition-all">
       <nav
         className="w-full flex justify-between items-center px-6 sm:px-10 lg:px-16 py-4 sm:py-5"
         aria-label="Main navigation"
