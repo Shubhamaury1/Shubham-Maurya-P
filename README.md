@@ -15,6 +15,7 @@ This project is a Next.js App Router conversion of the original React + Vite por
   - `/education`
   - `/experience`
   - `/projects`
+  - `/opensource`
   - `/contactme`
 
 ## What changed
