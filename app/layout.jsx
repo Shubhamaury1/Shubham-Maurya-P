@@ -1,4 +1,5 @@
 import { Plus_Jakarta_Sans, Caveat } from "next/font/google";
+import Script from "next/script";
 import Navbar from "../src/Component/Navbar.jsx";
 import ScrollToTopButton from "../src/Component/ScrollToTopButton.jsx";
 import "./globals.css";
@@ -136,6 +137,15 @@ export default function RootLayout({ children }) {
 
   return (
     <html lang="en" className={`${fontSans.variable} ${fontSignature.variable}`}>
+      <head>
+        {/* Google AdSense */}
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2854625192878178"
+          crossOrigin="anonymous"
+          strategy="beforeInteractive"
+        />
+      </head>
       <body className="font-sans antialiased bg-sky-50 text-[#092E53]">
         <Navbar />
         <ScrollToTopButton />
